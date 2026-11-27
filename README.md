@@ -14,6 +14,8 @@ That's it — no Node.js, no npm, nothing to install. An internet connection is
 needed the first time it loads (for the Google Fonts), otherwise it falls
 back to your system font.
 
+##Live Link 🔗 
+https://priyakumari-hub.github.io/portfolio/ 
 
 ## Files
 
